@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+}
+body{
+    background-color: #ffffff;
+    margin: 0;
+    font-family: Poppins;
+}
+
+.login__form{
+    background-color: #fffffe;
+    box-shadow: -2px 2px 40px rgb(170, 170, 170);
+    height: 500px;
+    width: 400px;
+    padding: 10px;
+    display: flex;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.login__form form{
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+}
+.login__form button{
+    width: 100px;
+    height: 30px;
+    background-color: #fffffe;
+    border: 2px solid rgb(49, 126, 177);
+    border-radius: 10px;
+    transition: 150ms linear;
+}
+.login__form button:hover{
+    background-color:  rgb(0, 122, 204);
+    color: white;
+
+}
+.login__form input {
+    width: 250px;
+    height: 15px;
+    padding: 7.5px 10px;
+    border: 1.5px solid rgb(175, 175, 175);
+    border-radius: 10px;
+    outline: none;
+}
+.login__form{
+
+}
+
+.container{
+    background-color: #ffffff;
+    min-height: 100vh;
+    padding: 130px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+    align-items: center;
+}
+.debugMsgContainer{
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+}
+.correct{
+    background-color: green;
+    color: white;
+}
+.error{
+    background-color: red;
+    color: #ffffff;
+}
+.hidden{
+    display: none;
+}
+.debugmsg{
+    width: 100%;
+    border-radius: 10px;
+    padding-left: 10px;
+}
